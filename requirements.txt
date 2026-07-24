@@ -1,0 +1,9 @@
+streamlit
+google-generativeai
+python-dotenv
+python-docx
+reportlab
+PyPDF2
+pandas
+pillow
+markdown
